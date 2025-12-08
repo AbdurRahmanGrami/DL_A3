@@ -109,4 +109,22 @@ These metrics provide a complete view of model performance and reliability.
 - Most stable across all metrics  
 - Most effective for early AD detection
 
+## 🔍 Key Insights
+
+- Data augmentation considerably improves generalization.  
+- CNN-LSTM hybrids effectively capture richer feature representations.  
+- SVM-based classifiers provide strong precision but lower recall.  
+- Transfer learning is effective but underperforms compared to custom-built networks.  
+- The **CNN-LSTM-with-Aug** model consistently achieves superior results.
+
+---
+
+## 🧾 Conclusion
+
+This project demonstrates the strong potential of deep learning for MRI-based Alzheimer’s Disease detection. The **CNN-LSTM-with-Aug** architecture delivered the highest performance, making it a strong candidate for future clinical decision-support systems.
+
+Further improvements could include:
+- Attention mechanisms  
+- 3D CNNs for volumetric MRI  
+- Multimodal image fusion (MRI + PET)  
 
