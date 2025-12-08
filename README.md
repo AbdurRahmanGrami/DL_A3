@@ -109,7 +109,4 @@ These metrics provide a complete view of model performance and reliability.
 - Most stable across all metrics  
 - Most effective for early AD detection
 
----
-
-## 📁 Repository Structure
 
