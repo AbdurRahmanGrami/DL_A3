@@ -1,6 +1,6 @@
 # Alzheimer's Disease Classification Using Deep Learning
 
-This repository presents the implementation, training, and evaluation of multiple deep learning models for early-stage Alzheimer's Disease (AD) detection using MRI data. The work aligns with the research findings reported in the study *“Classification of Alzheimer’s Disease using MRI Data Based on Deep Learning Techniques”* :contentReference[oaicite:0]{index=0}.
+This repository presents the implementation, training, and evaluation of multiple deep learning models for early-stage Alzheimer's Disease (AD) detection using MRI data. The work aligns with the research findings reported in the study *“Classification of Alzheimer’s Disease using MRI Data Based on Deep Learning Techniques”
 
 ---
 
